@@ -1,2 +1,13 @@
 .DS_Store
 
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Analysis results (generated files only)
+_my_additions/analysis_results/*.json
+*_analysis.json
+*_dashboard.json
+*/integration_analysis.json
+**/skills_dashboard.json
